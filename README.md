@@ -9,6 +9,12 @@ Automatically configures Discord to use a proxy server and copies `version.dll` 
 1. Double-click `setup_discord_proxy.bat`
 2. Or run: `.\discord_proxy_setup.ps1`
 
+## Auto-Startup
+
+To run automatically on Windows startup:
+1. Double-click `add_to_registry.bat`
+2. The script will run every time you log in
+
 ## Configuration
 
 Edit `config.env` to customize settings:
