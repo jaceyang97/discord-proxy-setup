@@ -1,0 +1,14 @@
+# Configuration files
+config.env
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# PowerShell
+*.ps1.log
+
+# Temporary files
+*.tmp
+*.temp
